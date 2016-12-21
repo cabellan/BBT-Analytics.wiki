@@ -1,4 +1,4 @@
-+ + The BIG Bell test: analysing the human randomness dataset
+### The BIG Bell test: analysing the human randomness dataset
 
 In this repository we put some example scripts to process the data that was collected during the BIG Bell test project from _the bellsters_. There are ~1 million missions played.
 
